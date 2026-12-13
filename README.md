@@ -20,8 +20,8 @@ A server on your local network, a web remote, desktop and Android remotes, and a
 ## Що вміє
 
 - **Плейлисти** — відео, музика, фото, ролики YouTube, картки-оголошення; переходи, фонова музика, біжучі рядки.
-- **Телевізори** — застосунок «Церква ТВ» (Android TV / Google TV), браузер Smart TV, Chromecast, DLNA, AirPlay, Kodi;
-  групи екранів.
+- **Телевізори** — застосунок «Церква ТВ» (Android TV / Google TV; сам відкривається, щойно телевізор увімкнули),
+  браузер Smart TV, Chromecast, DLNA, AirPlay, Kodi; групи екранів.
 - **Розклад і логіка показу** — сам вмикає ефір, плейлист за годинником, музику, оголошення чи заставку.
 - **Прямий ефір** — YouTube, HLS, камера (RTSP / RTMP / SRT / UDP), потік з OBS / vMix / ATEM, NDI.
 - **На екрані** — сповіщення, термінове оповіщення, зворотний відлік, годинник, емблема з підписом.
@@ -44,7 +44,9 @@ A server on your local network, a web remote, desktop and Android remotes, and a
 1. Поставте **сервер** на комп'ютер чи мережеве сховище церкви (один на всю церкву).
 2. Відкрийте **пульт** у браузері: `http://<адреса сервера>:8470`.
 3. На телевізорі з Google TV поставте **застосунок** — сервер сам його роздає:
-   `http://<адреса сервера>:8470/app.apk`.
+   `http://<адреса сервера>:8470/app.apk`. Під час першого запуску він попросить два дозволи Android: дайте обидва
+   й **один раз перезавантажте телевізор через меню** (не з розетки) — Android записує дозволи на диск не одразу.
+   Далі «Церква ТВ» відкриватиметься сама, щойно телевізор увімкнули, навіть після вимкнення з розетки.
 
 Докладно — у посібнику (PDF) серед файлів випуску.
 
@@ -52,15 +54,15 @@ A server on your local network, a web remote, desktop and Android remotes, and a
 
 | Що | Файл |
 |---|---|
-| Сервер, Windows 10 / 11 (64-біт) | `church-tv-1.0.1-windows-x64.zip` → `Встановити.cmd` |
-| Сервер, macOS 11+ (Apple Silicon та Intel) | `church-tv-1.0.1-macos.dmg` |
-| Сервер, Synology DSM 7 і Linux x64 | `church-tv-1.0.1-linux-x64.tar.gz` → `sudo sh install.sh` |
-| Сервер, Linux ARM64 (Raspberry Pi 4/5) | `church-tv-1.0.1-linux-arm64.tar.gz` → `sudo sh install.sh` |
-| Сервер, Docker | `church-tv-1.0.1-docker.tar.gz` → `docker compose up -d --build` |
-| Застосунок для телевізора | `church-tv-1.0.12.apk` |
-| Пульт для Mac | `church-tv-remote-1.0.1-macos.zip` |
-| Пульт для Windows | `church-tv-remote-1.0.1-windows.zip` |
-| Пульт для Android 5+ | `church-tv-remote-1.0.1-android.apk` |
+| Сервер, Windows 10 / 11 (64-біт) | `church-tv-1.0.2-windows-x64.zip` → `Встановити.cmd` |
+| Сервер, macOS 11+ (Apple Silicon та Intel) | `church-tv-1.0.2-macos.dmg` |
+| Сервер, Synology DSM 7 і Linux x64 | `church-tv-1.0.2-linux-x64.tar.gz` → `sudo sh install.sh` |
+| Сервер, Linux ARM64 (Raspberry Pi 4/5) | `church-tv-1.0.2-linux-arm64.tar.gz` → `sudo sh install.sh` |
+| Сервер, Docker | `church-tv-1.0.2-docker.tar.gz` → `docker compose up -d --build` |
+| Застосунок для телевізора | `church-tv-1.0.13.apk` |
+| Пульт для Mac | `church-tv-remote-1.0.2-macos.zip` |
+| Пульт для Windows | `church-tv-remote-1.0.2-windows.zip` |
+| Пульт для Android 5+ | `church-tv-remote-1.0.2-android.apk` |
 | Посібник | `ChurchTV-manual-uk.pdf` і чотири частини окремо |
 | Для чого це і де (uk, ru, en) | `ChurchTV-about-uk-ru-en.pdf` |
 | Контрольні суми | `SHA256SUMS.txt` |
@@ -74,9 +76,10 @@ A server on your local network, a web remote, desktop and Android remotes, and a
 
 ## Що ще не перевірено
 
-Це перший відкритий випуск. Чесно про межі:
+Чесно про межі:
 
-- застосунок телевізора 1.0.12 перевірено лише в емуляторі Google TV;
+- застосунок телевізора 1.0.13 перевірено в емуляторах Google TV (Android 11 і 14) і на одному справжньому
+  телевізорі з Google TV; підстраховку сервера пультом Google TV — лише на імітаторі;
 - Chromecast, DLNA, AirPlay і Kodi — переважно на програмних імітаторах; на вашому телевізорі поведінка може
   відрізнятися;
 - ефір перевірено на тестових потоках і справжньому ефірі YouTube — на комп'ютері, не на телевізорі; камеру й NDI
