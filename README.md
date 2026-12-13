@@ -52,15 +52,15 @@ A server on your local network, a web remote, desktop and Android remotes, and a
 
 | Що | Файл |
 |---|---|
-| Сервер, Windows 10 / 11 (64-біт) | `church-tv-1.0.0-windows-x64.zip` → `Встановити.cmd` |
-| Сервер, macOS 11+ (Apple Silicon та Intel) | `church-tv-1.0.0-macos.dmg` |
-| Сервер, Synology DSM 7 і Linux x64 | `church-tv-1.0.0-linux-x64.tar.gz` → `sudo sh install.sh` |
-| Сервер, Linux ARM64 (Raspberry Pi 4/5) | `church-tv-1.0.0-linux-arm64.tar.gz` → `sudo sh install.sh` |
-| Сервер, Docker | `church-tv-1.0.0-docker.tar.gz` → `docker compose up -d --build` |
+| Сервер, Windows 10 / 11 (64-біт) | `church-tv-1.0.1-windows-x64.zip` → `Встановити.cmd` |
+| Сервер, macOS 11+ (Apple Silicon та Intel) | `church-tv-1.0.1-macos.dmg` |
+| Сервер, Synology DSM 7 і Linux x64 | `church-tv-1.0.1-linux-x64.tar.gz` → `sudo sh install.sh` |
+| Сервер, Linux ARM64 (Raspberry Pi 4/5) | `church-tv-1.0.1-linux-arm64.tar.gz` → `sudo sh install.sh` |
+| Сервер, Docker | `church-tv-1.0.1-docker.tar.gz` → `docker compose up -d --build` |
 | Застосунок для телевізора | `church-tv-1.0.12.apk` |
-| Пульт для Mac | `church-tv-remote-1.0.0-macos.zip` |
-| Пульт для Windows | `church-tv-remote-1.0.0-windows.zip` |
-| Пульт для Android 5+ | `church-tv-remote-1.0.0-android.apk` |
+| Пульт для Mac | `church-tv-remote-1.0.1-macos.zip` |
+| Пульт для Windows | `church-tv-remote-1.0.1-windows.zip` |
+| Пульт для Android 5+ | `church-tv-remote-1.0.1-android.apk` |
 | Посібник | `ChurchTV-manual-uk.pdf` і чотири частини окремо |
 | Для чого це і де (uk, ru, en) | `ChurchTV-about-uk-ru-en.pdf` |
 | Контрольні суми | `SHA256SUMS.txt` |
